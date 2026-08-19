@@ -6,16 +6,8 @@ import { Lead, LeadStage } from '@/types';
 import { LeadScoreBadge } from '@/components/common/lead-score-badge';
 import confetti from 'canvas-confetti';
 import {
-  Kanban,
   Plus,
-  ArrowRight,
-  Phone,
-  Calendar,
-  DollarSign,
-  User,
   Clock,
-  Sparkles,
-  ChevronRight,
 } from 'lucide-react';
 
 const PIPELINE_STAGES: Array<{ id: LeadStage; title: string; color: string }> = [

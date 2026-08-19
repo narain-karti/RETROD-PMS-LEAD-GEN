@@ -37,5 +37,4 @@ export interface DiscoveredRawHotel {
 export interface DiscoveryProvider {
   name: string;
   searchHotels(query: HotelDiscoveryQuery): Promise<DiscoveredRawHotel[]>;
-  getPlaceDetails?(externalId: string): Promise<DiscoveredRawHotel | null>;
 }

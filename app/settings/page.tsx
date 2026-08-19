@@ -3,14 +3,8 @@
 import React, { useState, useEffect } from 'react';
 import { ScoringConfig, AuditLog } from '@/types';
 import {
-  Settings,
-  Sliders,
   CheckCircle2,
-  Building2,
-  Cpu,
-  History,
   Save,
-  RotateCcw,
 } from 'lucide-react';
 
 export default function SettingsPage() {

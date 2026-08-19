@@ -1,17 +1,7 @@
 'use client';
 
 import React, { useState, useEffect } from 'react';
-import { repository } from '@/lib/db/repository';
 import { Hotel } from '@/types';
-import {
-  BarChart3,
-  TrendingUp,
-  Target,
-  Flame,
-  CheckCircle2,
-  Users,
-  Compass,
-} from 'lucide-react';
 
 export default function AnalyticsPage() {
   const [hotels, setHotels] = useState<Hotel[]>([]);

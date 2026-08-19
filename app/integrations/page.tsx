@@ -4,8 +4,6 @@ import React, { useState } from 'react';
 import {
   Plug,
   CheckCircle2,
-  AlertCircle,
-  Key,
   Globe,
   Mail,
   Building2,
